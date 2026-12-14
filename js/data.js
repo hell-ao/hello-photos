@@ -23,7 +23,9 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [],
+    "cats": [
+      "新人"
+    ],
     "media": [
       {
         "type": "img",
@@ -44,7 +46,7 @@ window.PHOTOS = [
     "media": [
       {
         "type": "img",
-        "src": "./images/徐州/二街区/2.IMG_0133.jpg"
+        "src": "./images/徐州/二街区/2.72f8c5.jpg"
       }
     ]
   },
@@ -192,7 +194,9 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [],
+    "cats": [
+      "新人"
+    ],
     "media": [
       {
         "type": "img",
@@ -289,11 +293,13 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [],
+    "cats": [
+      "新人"
+    ],
     "media": [
       {
         "type": "img",
-        "src": "./images/徐州/润金城/1.IMG_0110.jpg"
+        "src": "./images/徐州/润金城/1.f2a3e3fe.jpg"
       }
     ]
   },
@@ -306,33 +312,18 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [],
+    "cats": [
+      "新人"
+    ],
     "media": [
       {
         "type": "img",
-        "src": "./images/徐州/润金城/2.IMG_0142.jpg"
+        "src": "./images/徐州/润金城/2.afafead9d.jpg"
       }
     ]
   },
   {
     "code": "117",
-    "city": "徐州",
-    "district": "润金城",
-    "map": "https://map.baidu.com/search/%E6%B6%A6%E9%87%91%E5%9F%8E2%E6%9C%9F-%E5%8C%97%E9%97%A8/@13053672.665,4038505.84,19z?querytype=s&da_src=shareurl&wd=%E6%B6%A6%E9%87%91%E5%9F%8E2%E6%9C%9F-%E5%8C%97%E9%97%A8&c=75&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E4%BA%91%E9%BE%99%E5%8C%BA&pn=0&sug=1&l=13&b=(11610922,3581916;11652138,3610844)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=680feee7f91fc0aa85154148&device_ratio=1",
-    "title": "新人",
-    "chips": [
-      "新人"
-    ],
-    "cats": [],
-    "media": [
-      {
-        "type": "img",
-        "src": "./images/徐州/润金城/3.IMG_0144.jpg"
-      }
-    ]
-  },
-  {
-    "code": "118",
     "city": "徐州",
     "district": "铜山万达",
     "map": "https://map.baidu.com/search/s-oho1%E5%8F%B7%E6%A5%BC/@13046165.875,4030933.78,19z?querytype=s&da_src=shareurl&wd=S-OHO1%E5%8F%B7%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13043594.995,4041020.02;13044238.995,4041472.02)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=f9fcfa07db1005f0fea7786e&device_ratio=1",
@@ -349,7 +340,7 @@ window.PHOTOS = [
     ]
   },
   {
-    "code": "119",
+    "code": "118",
     "city": "徐州",
     "district": "铜山万达",
     "map": "https://map.baidu.com/search/s-oho1%E5%8F%B7%E6%A5%BC/@13046165.875,4030933.78,19z?querytype=s&da_src=shareurl&wd=S-OHO1%E5%8F%B7%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13043594.995,4041020.02;13044238.995,4041472.02)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=f9fcfa07db1005f0fea7786e&device_ratio=1",
