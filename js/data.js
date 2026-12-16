@@ -182,17 +182,20 @@ window.PHOTOS = [
     "map": "https://map.baidu.com/search/%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC/@13046197.965,4031318.08,19z?querytype=s&da_src=shareurl&wd=%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13048915.195,4040375.7700000005;13049559.195,4040827.7700000005)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=1568cd54e024e5942bd7ab49&device_ratio=1",
     "title": "新人",
     "chips": [
+      "20岁",
       "新人"
     ],
-    "cats": [],
+    "cats": [
+      "20岁"
+    ],
     "media": [
       {
-        "type": "img",
-        "src": "./images/徐州/天赋广场/3.IMG_0149.jpg"
+        "type": "video",
+        "src": "./images/徐州/天赋广场/3.IMG_0148.mp4"
       },
       {
         "type": "img",
-        "src": "./images/徐州/天赋广场/3.IMG_0150.jpg"
+        "src": "./images/徐州/天赋广场/3.IMG_0149.jpg"
       }
     ]
   },
@@ -224,9 +227,12 @@ window.PHOTOS = [
     "map": "https://map.baidu.com/search/%E5%A5%A5%E8%BF%90%E5%9F%8Ea18%E6%A5%BC-%E4%B8%9C%E9%97%A8/@13049237.195,4040601.7700000005,19z?querytype=s&da_src=shareurl&wd=%E5%A5%A5%E8%BF%90%E5%9F%8EA18%E6%A5%BC-%E4%B8%9C%E9%97%A8&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E4%BA%91%E9%BE%99%E5%8C%BA&pn=0&sug=1&l=18&b=(13048657.894366374,4040237.0917448904;13049862.991769506,4041082.905450194)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=bb7f5e83bac2fe1af5c59c9c&device_ratio=1",
     "title": "新人",
     "chips": [
-      "新人"
+      "新人",
+      "20岁"
     ],
-    "cats": [],
+    "cats": [
+      "20岁"
+    ],
     "media": [
       {
         "type": "img",
