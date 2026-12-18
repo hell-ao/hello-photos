@@ -136,11 +136,14 @@ window.PHOTOS = [
     "city": "徐州",
     "district": "天赋广场",
     "map": "https://map.baidu.com/search/%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC/@13046197.965,4031318.08,19z?querytype=s&da_src=shareurl&wd=%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13048915.195,4040375.7700000005;13049559.195,4040827.7700000005)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=1568cd54e024e5942bd7ab49&device_ratio=1",
-    "title": "新人",
+    "title": "22岁12.18新到",
     "chips": [
+      "新人",
+      "22岁"
+    ],
+    "cats": [
       "新人"
     ],
-    "cats": [],
     "media": [
       {
         "type": "img",
@@ -260,6 +263,31 @@ window.PHOTOS = [
   {
     "code": "113",
     "city": "徐州",
+    "district": "绿地世纪城",
+    "map": "https://map.baidu.com/poi/%E5%B7%B4%E6%8B%89%E6%9E%9C%E6%B0%B4%E6%9E%9C%E4%B9%8B%E5%AE%B6(%E7%BB%BF%E5%9C%B0%E4%B8%96%E7%BA%AA%E5%9F%8E%E5%BA%97)/@13052875.536371091,4038606.860325709,18.61z?uid=f6583123594ae745b34c49c3&op_gel=0&ugc_type=3&ugc_ver=1&device_ratio=1&compat=1&en_uid=f6583123594ae745b34c49c3&pcevaname=pc4.1&querytype=detailConInfo&da_src=shareurl",
+    "title": "新人",
+    "chips": [
+      "新人",
+      "19岁"
+    ],
+    "cats": [
+      "新人",
+      "19岁"
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "./images/徐州/绿地世纪城/1.1c90192063b.mp4"
+      },
+      {
+        "type": "img",
+        "src": "./images/徐州/绿地世纪城/1.9a3e52bd.jpg"
+      }
+    ]
+  },
+  {
+    "code": "114",
+    "city": "徐州",
     "district": "铜山万达",
     "map": "https://map.baidu.com/search/s-oho1%E5%8F%B7%E6%A5%BC/@13046165.875,4030933.78,19z?querytype=s&da_src=shareurl&wd=S-OHO1%E5%8F%B7%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13043594.995,4041020.02;13044238.995,4041472.02)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=f9fcfa07db1005f0fea7786e&device_ratio=1",
     "title": "新人",
@@ -275,7 +303,7 @@ window.PHOTOS = [
     ]
   },
   {
-    "code": "114",
+    "code": "115",
     "city": "徐州",
     "district": "铜山万达",
     "map": "https://map.baidu.com/search/s-oho1%E5%8F%B7%E6%A5%BC/@13046165.875,4030933.78,19z?querytype=s&da_src=shareurl&wd=S-OHO1%E5%8F%B7%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13043594.995,4041020.02;13044238.995,4041472.02)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=f9fcfa07db1005f0fea7786e&device_ratio=1",
