@@ -155,10 +155,12 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [
-      "新人"
-    ],
+    "cats": [],
     "media": [
+      {
+        "type": "img",
+        "src": "./images/徐州/天山绿洲/1.c6fd0a84f2.jpg"
+      },
       {
         "type": "img",
         "src": "./images/徐州/天山绿洲/1.IMG_0134.jpg"
@@ -174,13 +176,11 @@ window.PHOTOS = [
     "chips": [
       "新人"
     ],
-    "cats": [
-      "新人"
-    ],
+    "cats": [],
     "media": [
       {
         "type": "img",
-        "src": "./images/徐州/天山绿洲/2.IMG_0135.jpg"
+        "src": "./images/徐州/天山绿洲/2.d17ecf1.jpg"
       }
     ]
   },
@@ -190,16 +190,16 @@ window.PHOTOS = [
     "district": "天山绿洲",
     "map": "https://map.baidu.com/search/%E5%A4%A9%E5%B1%B1%E7%BB%BF%E6%B4%B2%E4%B8%89%E6%9C%9Fb%E5%8C%BA-8%E6%A0%8B/@13043916.995,4041246.02,19z?querytype=s&da_src=shareurl&wd=%E5%A4%A9%E5%B1%B1%E7%BB%BF%E6%B4%B2%E4%B8%89%E6%9C%9FB%E5%8C%BA-8%E6%A0%8B&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E6%B3%89%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13043415.031591287,4041033.2127616;13044059.031591287,4041485.2127616)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=ab06717881f6e0e3e50738dc&device_ratio=1",
     "title": "新人",
-    "chips": [
-      "新人"
-    ],
-    "cats": [
-      "新人"
-    ],
+    "chips": [],
+    "cats": [],
     "media": [
       {
         "type": "img",
-        "src": "./images/徐州/天山绿洲/3.20e111cfb6a.jpg"
+        "src": "./images/徐州/天山绿洲/3.a92ba7b.jpg"
+      },
+      {
+        "type": "img",
+        "src": "./images/徐州/天山绿洲/3.jpg"
       }
     ]
   },
@@ -208,22 +208,21 @@ window.PHOTOS = [
     "city": "徐州",
     "district": "天赋广场",
     "map": "https://map.baidu.com/search/%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC/@13046197.965,4031318.08,19z?querytype=s&da_src=shareurl&wd=%E5%A4%A9%E8%B5%8B%E5%B9%BF%E5%9C%BA-10%E5%8F%B7%E5%85%AC%E5%AF%93%E6%A5%BC&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E9%93%9C%E5%B1%B1%E5%8C%BA&pn=0&sug=1&l=19&b=(13048915.195,4040375.7700000005;13049559.195,4040827.7700000005)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=1568cd54e024e5942bd7ab49&device_ratio=1",
-    "title": "22岁12.18新到",
-    "chips": [
-      "新人",
-      "22岁"
-    ],
+    "title": "12.23新到18岁",
+    "chips": [],
     "cats": [
-      "新人"
+      "新人",
+      "18岁",
+      "年轻"
     ],
     "media": [
       {
-        "type": "img",
-        "src": "./images/徐州/天赋广场/1.IMG_0151.jpg"
+        "type": "video",
+        "src": "./images/徐州/天赋广场/1.195b5d.mp4"
       },
       {
         "type": "img",
-        "src": "./images/徐州/天赋广场/1.IMG_0152.jpg"
+        "src": "./images/徐州/天赋广场/1.a6fd84.jpg"
       }
     ]
   },
@@ -322,9 +321,12 @@ window.PHOTOS = [
     "map": "https://map.baidu.com/search/%E5%A5%A5%E8%BF%90%E5%9F%8Ea18%E6%A5%BC-%E4%B8%9C%E9%97%A8/@13049237.195,4040601.7700000005,19z?querytype=s&da_src=shareurl&wd=%E5%A5%A5%E8%BF%90%E5%9F%8EA18%E6%A5%BC-%E4%B8%9C%E9%97%A8&c=316&src=0&wd2=%E5%BE%90%E5%B7%9E%E5%B8%82%E4%BA%91%E9%BE%99%E5%8C%BA&pn=0&sug=1&l=18&b=(13048657.894366374,4040237.0917448904;13049862.991769506,4041082.905450194)&from=webmap&biz_forward=%7B%22scaler%22:1,%22styles%22:%22pl%22%7D&sug_forward=bb7f5e83bac2fe1af5c59c9c&device_ratio=1",
     "title": "新人",
     "chips": [
-      "新人"
+      "新人",
+      "大胸"
     ],
-    "cats": [],
+    "cats": [
+      "大胸"
+    ],
     "media": [
       {
         "type": "img",
@@ -368,7 +370,8 @@ window.PHOTOS = [
       "20岁"
     ],
     "cats": [
-      "新人"
+      "新人",
+      "可外出"
     ],
     "media": [
       {
